@@ -34,7 +34,7 @@ Get-Fortune -Category StarTrek
 Author: Gregory F Martin
 
 .LINK
-https://github.com/gregorymartin/PSFortune
+https://github.com/gregoryfmartin/PSFortune
 #>
 Function Get-Fortune {
     Param (
