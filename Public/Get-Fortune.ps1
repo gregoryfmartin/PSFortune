@@ -9,6 +9,33 @@
 
 Set-StrictMode -Version Latest
 
+<#
+.SYNOPSIS
+Displays a random quote from a selected category, mimicking the UNIX 'fortune' command.
+
+.DESCRIPTION
+The Get-Fortune function selects and displays a random quote from one of several categories.
+Quotes are read from text files located in the Private directory. Each category corresponds to a different file.
+Quote information is copied from the upstream Fortune repository (http://bxr.su/OpenBSD/games/fortune/).
+
+.PARAMETER Category
+The category of quotes to display. Valid options are 'Sane', 'Insane', 'StarTrek', and 'Zippy'. Defaults to 'Sane'.
+These categories are of my own choosing and do not reflect any official categorization.
+
+.EXAMPLE
+Get-Fortune
+    Displays a random quote from the 'Sane' category.
+
+.EXAMPLE
+Get-Fortune -Category StarTrek
+    Displays a random quote from the 'StarTrek' category.
+
+.NOTES
+Author: Gregory F Martin
+
+.LINK
+https://github.com/gregorymartin/PSFortune
+#>
 Function Get-Fortune {
     Param (
         [ValidateSet('Sane', 'Insane', 'StarTrek', 'Zippy')]
